@@ -26,10 +26,14 @@ $$
 \frac{\partial u}{\partial \xi} \to \frac{\xi}{3\chi} + \frac{2p(\chi - 1)}{\xi \chi} = \frac{\xi}{3\chi} + \frac{2p}{\xi_s \chi}\left(\frac{\xi}{\xi_s}\right)^{2p-1}
 $$
 
-and thus (under the condition $0 < p \le 1$)
+and thus
 
 $$
-u \to \left(\frac{\xi}{\xi_s}\right)^{2p} + \frac{\xi^2}{6}
+u \to \left(\frac{\xi}{\xi_s}\right)^{2p} \quad (0 < p < 1)
+$$
+
+$$
+u \to \left(\frac{1}{6} + \frac{1}{\xi_s^2}\right)\xi^2 \quad (p = 1)
 $$
 
 It is important to note that, for consistency with the original assumption of $u \ll 1$ requires $\xi \ll 1$ and $(\xi/\xi_s)^{2p} \ll 1$ simultaneously. That is, simply choosing small $\xi = 10^{-5}$ is not enough: when $\xi_s = 10^{-5}$, the second term is order unity! The proper requirement would be therefore
@@ -39,11 +43,3 @@ $$
 $$
 
 for a chosen small value of $\epsilon$.
-
-
-
-Special cases:
-
-* $p = 0.5$  : $\frac{\partial u}{\partial \xi} \to \frac{1}{\xi_s}$ and $u \to \frac{\xi}{\xi_s}$
-
-* $p = 1$     : $\frac{\partial u}{\partial \xi} \to \left(\frac{1}{3} + \frac{2}{\xi_s^2}\right)\xi$ and $u \to \left(\frac{1}{6} + \frac{1}{\xi_s^2}\right)\xi^2$.
