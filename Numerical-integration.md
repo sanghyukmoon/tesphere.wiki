@@ -8,7 +8,7 @@ $$
 \frac{\partial m}{\partial \xi} = \xi^2 e^{-u}
 $$
 
-To supply the boundary condition, consider the limit $\xi \to 0$. Since $u \to 0$ as $\xi \to 0$, to leading order,
+To supply the initial conditions for the integration, consider the limit $\xi \to 0$. Since $u \to 0$ as $\xi \to 0$, to leading order,
 
 $$
 \frac{\partial m}{\partial \xi} \to \xi^2
@@ -23,11 +23,31 @@ $$
 It follows that, to leading order,
 
 $$
-\frac{\partial u}{\partial \xi} \to \frac{\xi}{3\chi} + \frac{2p(\chi - 1)}{\xi \chi}
+\frac{\partial u}{\partial \xi} \to \frac{\xi}{3\chi} + \frac{2p(\chi - 1)}{\xi \chi} = \frac{\xi}{3\chi} + \frac{2p}{\xi_s \chi}\left(\frac{\xi}{\xi_s}\right)^{2p-1}
 $$
 
-Here, for a given $\xi_s$ and $p$, the second term dominates in a strict $\xi \to 0$ limit. For numerical purposes, however, it is useful to know how small $\xi$ should be. We define $\xi_\*$ such that the first and second term becomes equal at $\xi = \xi_\*$.
+and thus
 
 $$
-\xi_\* = \xi_s \left( \frac{6p}{\xi_s^2} \right)^{\frac{1}{2 - 2p}}
+u \to \frac{\xi^2}{6} + \left(\frac{\xi}{\xi_s}\right)^{2p}.
 $$
+
+
+
+It is important to note that, for consistency with the original assumption of $u \ll 1$ requires $\xi \ll 1$ and $(\xi/\xi_s)^{2p} \ll 1$ simultaneously. That is, simply choosing small $\xi = 10^{-5}$ is not enough: when $\xi_s = 10^{-5}$, the second term is order unity! The proper requirement would be therefore
+
+$$
+\xi \le \min\left\\{(6\epsilon)^\frac{1}{2},\\,\xi_s \epsilon^\frac{1}{2p}\right\\}
+$$
+
+for a chosen small value of $\epsilon$.
+
+
+
+Special cases:
+
+* $p=0$          : $\frac{\partial u}{\partial \xi} \to \frac{\xi}{3}$ and $u \to \frac{\xi^2}{6}$.
+
+* $p = 0.5$  : $\frac{\partial u}{\partial \xi} \to \frac{1}{\xi_s}$ and $u \to \frac{\xi}{\xi_s}$
+
+* $p = 1$     : $\frac{\partial u}{\partial \xi} \to \left(\frac{1}{3} + \frac{2}{\xi_s^2}\right)\xi$ and $u \to \left(\frac{1}{6} + \frac{1}{\xi_s^2}\right)\xi^2$.
