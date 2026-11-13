@@ -1,4 +1,4 @@
-For numerical purposes, it is convenient to write Equation (33) as a coupled 1st order ODE in terms of $u$ and $m$ as follows:
+For numerical purposes, it is convenient to write Equation (33) as a system of two coupled first-order ODEs in terms of $u$ and $m$ as follows:
 
 $$
 \frac{\partial u}{\partial \xi} = \frac{m}{\xi^2 \chi} + \frac{2p(\chi - 1)}{\xi \chi}\\
