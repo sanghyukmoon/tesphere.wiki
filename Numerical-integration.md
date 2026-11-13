@@ -39,7 +39,7 @@ $$
 Consistency with the assumption $u \ll 1$ requires both $\xi \ll 1$ and $(\xi/\xi_s)^{2p} \ll 1$ simultaneously. That is, simply choosing small $\xi = 10^{-5}$ is not enough: when $\xi_s = 10^{-5}$, $u$ is order unity! The proper requirement would be therefore
 
 $$
-\xi \le \min\left\\{(6\epsilon)^\frac{1}{2},\\,\xi_s \epsilon^\frac{1}{2p}\right\\}
+\xi \le \min\left\\{\epsilon,\\,\xi_s \epsilon^\frac{1}{2p}\right\\}
 $$
 
 for a chosen small value of $\epsilon$.
