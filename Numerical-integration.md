@@ -20,7 +20,7 @@ $$
 m \to \frac{\xi^3}{3}.
 $$
 
-It follows that, to leading order,
+It follows that, to leading order in $\xi$,
 
 $$
 \frac{\partial u}{\partial \xi} \to \frac{\xi}{3\chi} + \frac{2p(\chi - 1)}{\xi \chi} = \frac{\xi}{3\chi} + \frac{2p}{\xi_s \chi}\left(\frac{\xi}{\xi_s}\right)^{2p-1}
