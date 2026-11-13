@@ -36,7 +36,7 @@ $$
 u \to \left(\frac{1}{6} + \frac{1}{\xi_s^2}\right)\xi^2 \quad (p = 1)
 $$
 
-It is important to note that, for consistency with the original assumption of $u \ll 1$ requires $\xi \ll 1$ and $(\xi/\xi_s)^{2p} \ll 1$ simultaneously. That is, simply choosing small $\xi = 10^{-5}$ is not enough: when $\xi_s = 10^{-5}$, the second term is order unity! The proper requirement would be therefore
+Consistency with the assumption $u \ll 1$ requires both $\xi \ll 1$ and $(\xi/\xi_s)^{2p} \ll 1$ simultaneously. That is, simply choosing small $\xi = 10^{-5}$ is not enough: when $\xi_s = 10^{-5}$, the second term is order unity! The proper requirement would be therefore
 
 $$
 \xi \le \min\left\\{(6\epsilon)^\frac{1}{2},\\,\xi_s \epsilon^\frac{1}{2p}\right\\}
