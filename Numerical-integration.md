@@ -29,7 +29,7 @@ $$
 and thus (under the condition $0 < p \le 1$)
 
 $$
-u \to \frac{\xi^2}{6} + \left(\frac{\xi}{\xi_s}\right)^{2p}.
+u \to \left(\frac{\xi}{\xi_s}\right)^{2p} + \frac{\xi^2}{6}
 $$
 
 It is important to note that, for consistency with the original assumption of $u \ll 1$ requires $\xi \ll 1$ and $(\xi/\xi_s)^{2p} \ll 1$ simultaneously. That is, simply choosing small $\xi = 10^{-5}$ is not enough: when $\xi_s = 10^{-5}$, the second term is order unity! The proper requirement would be therefore
